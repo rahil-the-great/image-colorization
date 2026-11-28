@@ -10,7 +10,8 @@ A PyTorch image colorization project using a ResNet-18 encoder with a U-Net styl
    pip install -r requirements.txt
    ```
 
-2. Download `best_resnet18_unet_colorization.pth` from the [Releases page](https://github.com/rahil-the-great/image-colorization/releases) once the checkpoint has been uploaded there, and place it in this folder. **The checkpoint has not yet been uploaded**, so ask the project owner for the file in the meantime.
+2. Download `best_resnet18_unet_colorization.pth` from https://github.com/rahil-the-great/image-colorization/releases/tag/v1.0
+   
 3. Run:
 
    ```bash
